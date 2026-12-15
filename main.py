@@ -14,7 +14,7 @@ dp = Dispatcher()
 TOKEN_FILE = Path("token.encrypt")
 
 ALLOWED_ID = 5215785810
-LAPTOP_MAC = "40:c2:ba:b2:04:d8"  # MAC проводной карты
+LAPTOP_MAC = "40:c2:ba:b2:04:d8" 
 
 @dp.message(CommandStart())
 async def start(message: Message) -> None:
